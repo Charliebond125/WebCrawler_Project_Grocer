@@ -1,0 +1,5 @@
+
+scrapy==2.11
+pymongo==4.6.1
+scrapy-playwright
+requests==2.31.0

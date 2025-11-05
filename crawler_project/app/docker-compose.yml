@@ -1,0 +1,26 @@
+services:
+  mongo:
+    image: mongo:7.0
+    container_name: mongodb
+    restart: always
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+    
+  crawler:
+    build: .
+    container_name: retail-crawler
+    depends_on:
+      - mongo
+    environment:
+      - MONGO_URI=mongodb://mongo:27017/
+      - MONGO_DATABASE=retail_crawler
+    volumes:
+      - ./retail_crawler:/app/retail_crawler
+      - ./scrapy.cfg:/app/scrapy.cfg
+    working_dir: /app
+    command: ["scrapy", "crawl", "tesco_spider"]
+
+volumes:
+  mongo-data:
