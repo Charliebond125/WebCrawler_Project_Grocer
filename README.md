@@ -1,4 +1,19 @@
 # WebCrawler_Project_Grocer
+____________________________________
+This test branch is used for the purpose of scraping quotes from quotes.toscrape.com to ensure app constistency and is working as expected.
+
+Issues found:
+- Getting docker to use the correct working directory/file
+
+Issues resolved:
+- Getting docker to use the correct working directory/file
+
+Goals met:
+- Using the correct set of commands to ensure the crawler provides the information and then closing.
+- Using MongoDB and its commands to read the data
+- Using MongoDB Compass locally to view the scraped data
+____________________________________
+
 Using containerisation (Docker) to construct a web crawler using MongoDB, Python, and Scrapy (playwright) to grab grocer data, input this into a dynamic database, and use this for further analysis.
 
 The goal is:
